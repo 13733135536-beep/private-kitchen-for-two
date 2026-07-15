@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[4441,[],""]
+3:I[4461,[],""]
+:HL["/private-kitchen-for-two/_next/static/css/1bca4265e682b211.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/private-kitchen-for-two/_next/static/css/1bca4265e682b211.css","precedence":"next"}]],["$","html",null,{"lang":"zh-CN","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"BNTw-Y44Jb3SeWLdXKLG7"}

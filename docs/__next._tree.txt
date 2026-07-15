@@ -1,0 +1,2 @@
+:HL["/private-kitchen-for-two/_next/static/css/1bca4265e682b211.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"BNTw-Y44Jb3SeWLdXKLG7"}
